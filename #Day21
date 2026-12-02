@@ -1,1 +1,47 @@
-...
+# Day 5 – Multiplication of Fractions
+
+## 📌 Topic
+Multiplication of Fractions
+
+## 🎯 What I Learned
+Today, I learned how to multiply two or more fractions and simplify the resulting fraction.
+
+### 1. Basic Rule
+To multiply fractions:
+1. Multiply the numerators.
+2. Multiply the denominators.
+3. Simplify the result if possible.
+
+### 2. Formula
+
+\[
+\frac{a}{b} \times \frac{c}{d}
+=
+\frac{a \times c}{b \times d}
+\]
+
+### 3. Example
+
+\[
+\frac{2}{3} \times \frac{3}{4}
+=
+\frac{2 \times 3}{3 \times 4}
+=
+\frac{6}{12}
+=
+\frac{1}{2}
+\]
+
+### 4. Important Points
+- Multiply numerator by numerator.
+- Multiply denominator by denominator.
+- Simplify the fraction using the GCD (Greatest Common Divisor).
+- Cross-cancellation can make calculations easier.
+
+## 💡 Key Takeaway
+Multiplication of fractions is straightforward: multiply the numerators and denominators separately, then simplify the result.
+
+## 📅 Progress
+**DSA / Mathematical Problem Solving – Day 5**
+
+Consistency is the key to improving problem-solving skills! 🚀
